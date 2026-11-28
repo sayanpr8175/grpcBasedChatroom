@@ -158,7 +158,7 @@ To call the RPCs by hand instead, import `groomserver/Protos/groom.proto` into a
 
 ## Known limitations
 
-This is a learning project, so all server state lives in static, in-memory collections. These are the shortcuts a reviewer will spot, with the production fix for each.
+This is a project to review and practice my knowledge in gRpc, so all server state lives in static, in-memory collections. These are the shortcuts a reviewer will spot, with the production fix for each.
 
 | Shortcut | Effect | Fix |
 | --- | --- | --- |
