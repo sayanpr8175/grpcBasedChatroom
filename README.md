@@ -1,6 +1,6 @@
 # gRoom: a gRPC chat room in .NET
 
-A small chat room built to learn gRPC in .NET. One ASP.NET Core server, a chat client, an admin monitor and a news bot use all four gRPC call types between them: unary, client streaming, server streaming and bidirectional streaming. The chat client also connects over HTTPS, sends an `Authorization` header as call metadata, and sets a call deadline.
+A small chat room built to review and practice my gRPC skills in .NET. One ASP.NET Core server, a chat client, an admin monitor and a news bot use all four gRPC call types between them: unary, client streaming, server streaming and bidirectional streaming. The chat client also connects over HTTPS, sends an `Authorization` header as call metadata, and sets a call deadline.
 
 ![Server log, admin console and three chat clients in room Cars](ProjectImages/grpc_final_chat_apps_with_server_admin_console_news_bot.PNG)
 
